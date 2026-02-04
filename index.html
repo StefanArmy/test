@@ -1,25 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <title>Kalkulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <main>
+        <div id="container">
+            <div id="info">
+                <h1>Kalkulator</h1>
+            </div>
+            
+            <select id="funkcje">
+                <option value="+">Dodawanie</option>
+                <option value="-">Odejmowanie</option>
+                <option value="*">Mnożenie</option>
+                <option value="/">Dzielenie</option>
+                <option value="^">Potęgowanie</option>
+            </select>
+            <br>
 
-    <header></header>
+            <input type="number" placeholder="Podaj a" id="a">
+            <input type="number" placeholder="Podaj b" id="b">
+            <br>
 
-    <section>
-        <p id="p"></p>
-        <script>
+            <input type="submit" value="Oblicz" id="oblicz">
+            <br>
 
-        </script>
-    </section>
+            <input type="text" readonly id="wynik">
+
+            <div id="hisbox">
+                <h3>Historia: </h3>
+                <input type="text" readonly id="his">
+            </div>
+        </div>
+    </main>
+
     <footer></footer>
 
 
-    <script src="script.js"></script>
 </body>
 </html>

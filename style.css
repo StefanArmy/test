@@ -1,0 +1,45 @@
+#container
+{
+    margin: auto;
+    width: 350px;
+    background-color: #cbcbcb;
+    border-radius: 5px;
+    border: solid 3px rgb(76, 76, 76);
+    padding: 10px 50px;
+    text-align: center;
+}
+
+input
+{
+    width: 150px;
+    height: 25px;
+    background-color: #ffffff;
+    border: solid 3px rgb(76, 76, 76);
+    border-radius: 5px;
+    margin: 5px;
+}
+
+select
+{
+    width: 150px;
+    height: 35px;
+    background-color: #ffffff;
+    border: solid 2px rgb(76, 76, 76);
+    border-radius: 5px;
+}
+
+#oblicz
+{
+    width: 100px;
+    height: 40px;
+    background-color: #ffffff;
+    transition: 0.2s;
+}
+
+#oblicz:hover
+{
+    width: 110px;
+    height: 44px;
+    background-color: #eaeaea;
+    transition: 0.2s;
+}
